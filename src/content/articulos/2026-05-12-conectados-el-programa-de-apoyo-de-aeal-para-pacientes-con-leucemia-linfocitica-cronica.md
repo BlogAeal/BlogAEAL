@@ -11,7 +11,7 @@ fuente:
   fecha_original: 2026-05-12
 imagen:
   url: "https://blogaeal.github.io/BlogAEAL/assets/uploads/2026-05-12_aeal_conectados-el-programa-de-apoyo-de-aeal-para-pacientes-con-leucemia-linfocitica-cronica_01.webp"
-  alt: "Banner del programa Conectados de AEAL, con el teléfono gratuito 900 104 576 para pacientes con leucemia linfocítica crónica"
+  alt: "Cartel del programa Conectados de AEAL dirigido a pacientes con leucemia linfocítica crónica, con el teléfono gratuito 900 104 576"
 destacado: false
 estado: publicado
 meta_titulo: "Conectados: programa de apoyo a pacientes con LLC de AEAL"
@@ -75,4 +75,4 @@ Con Conectados, reafirmamos nuestro compromiso de estar cerca de las personas co
 
 * [AEAL — Asociación Española de Afectados por Linfoma, Mieloma y Leucemia](https://www.aeal.es/)
 
-![Cartel del programa Conectados de AEAL dirigido a pacientes con leucemia linfocítica crónica, con el teléfono gratuito 900 104 576](/BlogAEAL/assets/uploads/2026-05-12_aeal_conectados-el-programa-de-apoyo-de-aeal-para-pacientes-con-leucemia-linfocitica-cronica_02.webp)
+![Banner del programa Conectados de AEAL, con el teléfono gratuito 900 104 576 para pacientes con leucemia linfocítica crónica](/BlogAEAL/assets/uploads/2026-05-12_aeal_conectados-el-programa-de-apoyo-de-aeal-para-pacientes-con-leucemia-linfocitica-cronica_02.webp)
