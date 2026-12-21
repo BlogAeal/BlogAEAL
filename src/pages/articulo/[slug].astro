@@ -19,7 +19,18 @@ const renderedHtml = (rendered.html ?? '').replaceAll('src="/assets/', `src="${i
 
 const minutos = data.tiempo_lectura ?? tiempoLectura(articulo.body);
 const homeHref = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
-const coverUrl = !data.imagen?.url ? null : (/^https?:\/\//.test(data.imagen.url) ? data.imagen.url : `${homeHref}${data.imagen.url.replace(/^\//, '')}`);
+// La portada se guarda como URL absoluta al sitio publicado, asi que en la vista
+// previa local apunta a una imagen que todavia no existe y sale rota. Solo en
+// desarrollo la servimos desde la copia local del repo. En el build no cambia nada.
+// La ruta que queda tras quitar el origen ya trae la base (/BlogAEAL/...), asi que
+// no debe volver a pasar por homeHref: se duplicaria el prefijo.
+const ORIGEN_PUBLICO = 'https://blogaeal.github.io';
+const urlPortada = data.imagen?.url ?? null;
+const coverUrl = !urlPortada
+  ? null
+  : (import.meta.env.DEV && urlPortada.startsWith(ORIGEN_PUBLICO)
+      ? urlPortada.slice(ORIGEN_PUBLICO.length)
+      : (/^https?:\/\//.test(urlPortada) ? urlPortada : `${homeHref}${urlPortada.replace(/^\//, '')}`));
 ---
 <Base
   title={`${data.meta_titulo ?? data.titulo} · AEAL`}
